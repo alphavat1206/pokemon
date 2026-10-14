@@ -1,0 +1,20 @@
+# Unity 캐시 및 로컬 설정
+/.utmp/
+/.vs/
+[Ll]ibrary/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Tt]emp/
+[Oo]bj/
+
+# Unity/Visual Studio 자동 생성 파일
+*.csproj
+*.sln
+*.slnx
+*.user
+
+# 빌드 결과물
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/*_BurstDebugInformation_DoNotShip/
+/*.apk
+/*.zip

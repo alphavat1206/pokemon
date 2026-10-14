@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f5710e0e5048c944b58331bde45fe0e, type: 3}
+  m_Name: "\uC2A4\uD30C\uD06C"
+  m_EditorClassIdentifier: Assembly-CSharp::MoveData
+  moveName: "\uC2A4\uD30C\uD06C"
+  type: 3
+  category: 0
+  effect: 0
+  power: 65
+  requiresAccuracyCheck: 1
+  accuracy: 100
+  maxPP: 20
+  healAmount: 0

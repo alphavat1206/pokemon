@@ -1,0 +1,4 @@
+Kenney Particle Pack
+https://kenney.nl/assets/particle-pack
+License: CC0
+light.png = light_01.png; flare.png = flare_01.png; star.png = star_01.png

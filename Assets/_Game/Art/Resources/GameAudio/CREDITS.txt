@@ -1,0 +1,9 @@
+Game audio sources (CC0):
+Battle: 8-Bit Battle Loop — Wolfgang_ / Theodore Kerr
+https://opengameart.org/content/8-bit-battle-loop
+Home / menus: Flowerbed Fields [Loop] — Zane Little Music
+https://opengameart.org/content/flowerbed-fields-loop
+UI / gameplay SFX: Interface Sounds — Kenney
+https://kenney.nl/assets/interface-sounds
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Original files are unchanged. Runtime volume: music 0.22, effects 0.40.

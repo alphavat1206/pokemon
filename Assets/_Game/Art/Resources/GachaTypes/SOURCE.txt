@@ -1,0 +1,22 @@
+Source: https://github.com/partywhale/pokemon-type-icons
+License: MIT
+SVG originals rasterized to transparent 512 x 512 PNG.
+
+normal: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/normal.svg
+fire: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/fire.svg
+water: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/water.svg
+electric: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/electric.svg
+grass: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/grass.svg
+ice: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/ice.svg
+fighting: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/fighting.svg
+poison: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/poison.svg
+ground: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/ground.svg
+flying: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/flying.svg
+psychic: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/psychic.svg
+bug: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/bug.svg
+rock: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/rock.svg
+ghost: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/ghost.svg
+dragon: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/dragon.svg
+dark: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/dark.svg
+steel: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/steel.svg
+fairy: https://raw.githubusercontent.com/partywhale/pokemon-type-icons/main/icons/fairy.svg

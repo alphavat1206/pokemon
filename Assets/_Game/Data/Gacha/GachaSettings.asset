@@ -1,0 +1,1531 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f959b1df11f99a747904207be652e5ca, type: 3}
+  m_Name: GachaSettings
+  m_EditorClassIdentifier: Assembly-CSharp::GachaSettings
+  rules:
+    costPerDraw: 1
+    startingCurrency: 10
+    rareWeight: 80
+    epicWeight: 19
+    uniqueWeight: 0.8
+    legendaryWeight: 0.1
+    mythicWeight: 0.1
+    legendaryGuaranteedDraw: 200
+    uniqueGuaranteedDraw: 100
+  pool:
+  - id: bulbasaur
+    displayName: "\uC774\uC0C1\uD574\uC528"
+    sprite: {fileID: 21300000, guid: 30a8a4b92e5ed524693f6e914567aa28, type: 3}
+    backSprite: {fileID: 21300000, guid: 9eb57098a840836498040832ed114ff8, type: 3}
+    grade: 0
+    type: 4
+  - id: ivysaur
+    displayName: "\uC774\uC0C1\uD574\uD480"
+    sprite: {fileID: 21300000, guid: eba189e08ec5493e8695c567eeb664da, type: 3}
+    backSprite: {fileID: 21300000, guid: be518d2ab4944f9790216477f9d67b32, type: 3}
+    grade: 1
+    type: 4
+  - id: venusaur
+    displayName: "\uC774\uC0C1\uD574\uAF43"
+    sprite: {fileID: 21300000, guid: 4d2bccc3557b4c5fb98470ee0959e44c, type: 3}
+    backSprite: {fileID: 21300000, guid: 2853bd5831434117aaa613567e445a53, type: 3}
+    grade: 2
+    type: 4
+  - id: charmander
+    displayName: "\uD30C\uC774\uB9AC"
+    sprite: {fileID: 21300000, guid: 6e1d002bc125c6f4b874353a2f0cbd88, type: 3}
+    backSprite: {fileID: 21300000, guid: 1b2bb531ff712b944b79f9b05c455b43, type: 3}
+    grade: 0
+    type: 1
+  - id: charmeleon
+    displayName: "\uB9AC\uC790\uB4DC"
+    sprite: {fileID: 21300000, guid: 2a3f39f58aef40019d0f392b5bd250b0, type: 3}
+    backSprite: {fileID: 21300000, guid: 71e8cee737c043b4ba308c08598e820c, type: 3}
+    grade: 1
+    type: 1
+  - id: charizard
+    displayName: "\uB9AC\uC790\uBABD"
+    sprite: {fileID: 21300000, guid: 9a07a82b5d0745ff9e5aa9c6582f5270, type: 3}
+    backSprite: {fileID: 21300000, guid: a869858128f542fda320098a1b1128e9, type: 3}
+    grade: 2
+    type: 1
+  - id: squirtle
+    displayName: "\uAF2C\uBD80\uAE30"
+    sprite: {fileID: 21300000, guid: 622450f3787bde04f974c9ffbebdaf95, type: 3}
+    backSprite: {fileID: 21300000, guid: b396701ecbb4c1e4b93e43a1bb891514, type: 3}
+    grade: 0
+    type: 2
+  - id: wartortle
+    displayName: "\uC5B4\uB2C8\uBD80\uAE30"
+    sprite: {fileID: 21300000, guid: 4f8bece28d9d453f8ff79e4846c35f02, type: 3}
+    backSprite: {fileID: 21300000, guid: bd463efe7d2c4948b9104e9cc9c322e4, type: 3}
+    grade: 1
+    type: 2
+  - id: blastoise
+    displayName: "\uAC70\uBD81\uC655"
+    sprite: {fileID: 21300000, guid: 335a6a14e21248bb8eafd006b1d287ad, type: 3}
+    backSprite: {fileID: 21300000, guid: 09313d0006a646fdb295abba8bd16e12, type: 3}
+    grade: 2
+    type: 2
+  - id: caterpie
+    displayName: "\uCE90\uD130\uD53C"
+    sprite: {fileID: 21300000, guid: a8902e8ecaab4ab7b9699c2f674557e6, type: 3}
+    backSprite: {fileID: 21300000, guid: eb13c7eb3bd3498fa106a3504cd3f67b, type: 3}
+    grade: 0
+    type: 11
+  - id: metapod
+    displayName: "\uB2E8\uB370\uAE30"
+    sprite: {fileID: 21300000, guid: a7310b0b86534f27bf0c442d3ba6c2e8, type: 3}
+    backSprite: {fileID: 21300000, guid: 8f13c8daaa7347309d2477c0e340bf86, type: 3}
+    grade: 1
+    type: 11
+  - id: butterfree
+    displayName: "\uBC84\uD130\uD50C"
+    sprite: {fileID: 21300000, guid: a3d3c85464b74bec97f32895f05d1ae3, type: 3}
+    backSprite: {fileID: 21300000, guid: a4c4b18a3daa467887cebaef43c71625, type: 3}
+    grade: 2
+    type: 11
+  - id: weedle
+    displayName: "\uBFD4\uCDA9\uC774"
+    sprite: {fileID: 21300000, guid: 107ac28e51f74290b84fd3bb1e78c1b9, type: 3}
+    backSprite: {fileID: 21300000, guid: 8bcbe28114474c4eb5350f3f63759f83, type: 3}
+    grade: 0
+    type: 11
+  - id: kakuna
+    displayName: "\uB531\uCDA9\uC774"
+    sprite: {fileID: 21300000, guid: eefdc3207f8247fbb492779e04e55da8, type: 3}
+    backSprite: {fileID: 21300000, guid: 95b30581e0b34d97b9c997a5605c7b2a, type: 3}
+    grade: 1
+    type: 11
+  - id: beedrill
+    displayName: "\uB3C5\uCE68\uBD95"
+    sprite: {fileID: 21300000, guid: 3eb164240b9947b9ad6ff5a42219dd51, type: 3}
+    backSprite: {fileID: 21300000, guid: eb44c28d54e841c49898aa08853971b5, type: 3}
+    grade: 2
+    type: 11
+  - id: pidgey
+    displayName: "\uAD6C\uAD6C"
+    sprite: {fileID: 21300000, guid: aaa6161f56064319a27aec9be81384bb, type: 3}
+    backSprite: {fileID: 21300000, guid: 5b048d55799a49bdb8f4fec45bce8e03, type: 3}
+    grade: 0
+    type: 0
+  - id: pidgeotto
+    displayName: "\uD53C\uC8E4"
+    sprite: {fileID: 21300000, guid: 083d6482bc6e4da480fbd8fda3675239, type: 3}
+    backSprite: {fileID: 21300000, guid: f4ba12443a424e65b52ed1784120328c, type: 3}
+    grade: 1
+    type: 0
+  - id: pidgeot
+    displayName: "\uD53C\uC8E4\uD22C"
+    sprite: {fileID: 21300000, guid: 7ff26b0f57a64d4886fecd78b1f1341b, type: 3}
+    backSprite: {fileID: 21300000, guid: e9f82cba3cb34922a56829a7d5134bf6, type: 3}
+    grade: 2
+    type: 0
+  - id: rattata
+    displayName: "\uAF2C\uB81B"
+    sprite: {fileID: 21300000, guid: af19261caa0e404bbafc6f1d29e4dcfc, type: 3}
+    backSprite: {fileID: 21300000, guid: 1fa01d122a92491990b126c792401348, type: 3}
+    grade: 0
+    type: 0
+  - id: raticate
+    displayName: "\uB808\uD2B8\uB77C"
+    sprite: {fileID: 21300000, guid: 6b90d97016714e1b882e2852a83ac8e7, type: 3}
+    backSprite: {fileID: 21300000, guid: 3cfbdce888964713a43d3b3997d1c4a8, type: 3}
+    grade: 1
+    type: 0
+  - id: spearow
+    displayName: "\uAE68\uBE44\uCC38"
+    sprite: {fileID: 21300000, guid: 084d22ebae7e4e5c91e082371421669d, type: 3}
+    backSprite: {fileID: 21300000, guid: 4fdcec1be0c9407b9f5e89d7789ace36, type: 3}
+    grade: 0
+    type: 0
+  - id: fearow
+    displayName: "\uAE68\uBE44\uB4DC\uB9B4\uC870"
+    sprite: {fileID: 21300000, guid: 9927969dc52a4b3aa1fb6f60aaccdb9a, type: 3}
+    backSprite: {fileID: 21300000, guid: 5a519c9316414f049eb3b24067271e08, type: 3}
+    grade: 1
+    type: 0
+  - id: ekans
+    displayName: "\uC544\uBCF4"
+    sprite: {fileID: 21300000, guid: e882c52c48334360af3024d8ae80efc1, type: 3}
+    backSprite: {fileID: 21300000, guid: 3d4f5e56ee6f442ea236cd261eba2882, type: 3}
+    grade: 0
+    type: 7
+  - id: arbok
+    displayName: "\uC544\uBCF4\uD06C"
+    sprite: {fileID: 21300000, guid: 96c03ea9f2b64c90a23288b3225182b4, type: 3}
+    backSprite: {fileID: 21300000, guid: e52d4f332d7c4c3ebbbe493c541414cb, type: 3}
+    grade: 1
+    type: 7
+  - id: pikachu
+    displayName: "\uD53C\uCE74\uCE04"
+    sprite: {fileID: 21300000, guid: 5e8d73e980f99d646b8cbe7c3179bb7b, type: 3}
+    backSprite: {fileID: 21300000, guid: 16cae47d289798d43b5ad1e4b751b95c, type: 3}
+    grade: 2
+    type: 3
+  - id: raichu
+    displayName: "\uB77C\uC774\uCE04"
+    sprite: {fileID: 21300000, guid: fec9b3b0a0f7454784bb151c68a3ef78, type: 3}
+    backSprite: {fileID: 21300000, guid: 49c2bcfa5ca34a18afe43b8b3e6a9295, type: 3}
+    grade: 1
+    type: 3
+  - id: sandshrew
+    displayName: "\uBAA8\uB798\uB450\uC9C0"
+    sprite: {fileID: 21300000, guid: 7a73fbb33ddf4b89abcc42a7d8ffec46, type: 3}
+    backSprite: {fileID: 21300000, guid: ce0526634c4d4589a98dcaab1d483ff5, type: 3}
+    grade: 0
+    type: 8
+  - id: sandslash
+    displayName: "\uACE0\uC9C0"
+    sprite: {fileID: 21300000, guid: 4d769acef7d64309be2dbbcf4abbd006, type: 3}
+    backSprite: {fileID: 21300000, guid: 118e54073fd2453783bb00685b3e94c9, type: 3}
+    grade: 1
+    type: 8
+  - id: nidoran-f
+    displayName: "\uB2C8\uB4DC\uB7F0\u2640"
+    sprite: {fileID: 21300000, guid: 491f8ce091cf43b9aa0b6f24790e3fc2, type: 3}
+    backSprite: {fileID: 21300000, guid: 1b53a7ab4375487daf03ae2f10ca0f87, type: 3}
+    grade: 0
+    type: 7
+  - id: nidorina
+    displayName: "\uB2C8\uB4DC\uB9AC\uB098"
+    sprite: {fileID: 21300000, guid: d13b9fd892b544ecb278ccf01268d5da, type: 3}
+    backSprite: {fileID: 21300000, guid: 1349182db1a34ae4b168d429d1898ada, type: 3}
+    grade: 0
+    type: 7
+  - id: nidoqueen
+    displayName: "\uB2C8\uB4DC\uD038"
+    sprite: {fileID: 21300000, guid: 963fbef261b54653881366a4773790b5, type: 3}
+    backSprite: {fileID: 21300000, guid: 8bb459da420341448582dc977a43dbfa, type: 3}
+    grade: 1
+    type: 7
+  - id: nidoran-m
+    displayName: "\uB2C8\uB4DC\uB7F0\u2642"
+    sprite: {fileID: 21300000, guid: c067b6295714425d88a564ef50ca59d2, type: 3}
+    backSprite: {fileID: 21300000, guid: dec3bb2da7f6458499e010ae970a711e, type: 3}
+    grade: 0
+    type: 7
+  - id: nidorino
+    displayName: "\uB2C8\uB4DC\uB9AC\uB178"
+    sprite: {fileID: 21300000, guid: 2449c45ff9554722852d37add51b2671, type: 3}
+    backSprite: {fileID: 21300000, guid: c2fde6be3fe84eae8af1972ee521fbc3, type: 3}
+    grade: 0
+    type: 7
+  - id: nidoking
+    displayName: "\uB2C8\uB4DC\uD0B9"
+    sprite: {fileID: 21300000, guid: 337fb8191a6545a98438d472de496ebb, type: 3}
+    backSprite: {fileID: 21300000, guid: 812cfe7ef7574bfd82054bbc9e462cc7, type: 3}
+    grade: 1
+    type: 7
+  - id: clefairy
+    displayName: "\uC090\uC090"
+    sprite: {fileID: 21300000, guid: 66176b0351cb4238877fd35585c3c153, type: 3}
+    backSprite: {fileID: 21300000, guid: 7131bf3a5b0d48f2853079c6a73ddae1, type: 3}
+    grade: 0
+    type: 17
+  - id: clefable
+    displayName: "\uD53D\uC2DC"
+    sprite: {fileID: 21300000, guid: cf17b58249114b718c291cab31d37e6b, type: 3}
+    backSprite: {fileID: 21300000, guid: 77f7b2e91ece44649f131c9fedeaf585, type: 3}
+    grade: 1
+    type: 17
+  - id: vulpix
+    displayName: "\uC2DD\uC2A4\uD14C\uC77C"
+    sprite: {fileID: 21300000, guid: b9e8fb3e0f9d4e8099fbb8eddbda527a, type: 3}
+    backSprite: {fileID: 21300000, guid: affeb99f794e4b8f844109b910e1af08, type: 3}
+    grade: 0
+    type: 1
+  - id: ninetales
+    displayName: "\uB098\uC778\uD14C\uC77C"
+    sprite: {fileID: 21300000, guid: 8b1a39dd6dd34aca99dac49d183ff119, type: 3}
+    backSprite: {fileID: 21300000, guid: c7ba8f0158ab4aedbd6ddabc3113da9f, type: 3}
+    grade: 1
+    type: 1
+  - id: jigglypuff
+    displayName: "\uD478\uB9B0"
+    sprite: {fileID: 21300000, guid: 401937dba4884c9da8eb5abe7b0ed839, type: 3}
+    backSprite: {fileID: 21300000, guid: 3f2c965940134399ac61dcfabbb914f8, type: 3}
+    grade: 0
+    type: 0
+  - id: wigglytuff
+    displayName: "\uD478\uD06C\uB9B0"
+    sprite: {fileID: 21300000, guid: 0976334c921246a58e5e7a509b25919c, type: 3}
+    backSprite: {fileID: 21300000, guid: 57fa77aa0e664b7b98de93bb116c31bc, type: 3}
+    grade: 1
+    type: 0
+  - id: zubat
+    displayName: "\uC8FC\uBC43"
+    sprite: {fileID: 21300000, guid: 9d8c674d17f64b7aa87a5ebf943f6e12, type: 3}
+    backSprite: {fileID: 21300000, guid: 3dd0cde523124eb69ab53535b808e026, type: 3}
+    grade: 0
+    type: 7
+  - id: golbat
+    displayName: "\uACE8\uBC43"
+    sprite: {fileID: 21300000, guid: 852071977693435a876f981e840cbfe4, type: 3}
+    backSprite: {fileID: 21300000, guid: 18c2d864e1124dd28539a05dcff76f12, type: 3}
+    grade: 1
+    type: 7
+  - id: oddish
+    displayName: "\uB69C\uBC85\uCD78"
+    sprite: {fileID: 21300000, guid: 53c9644234324defa79beeecb90f373a, type: 3}
+    backSprite: {fileID: 21300000, guid: 0fdfc07117a54492abc37050cade9bf0, type: 3}
+    grade: 0
+    type: 4
+  - id: gloom
+    displayName: "\uB0C4\uC0C8\uAF2C"
+    sprite: {fileID: 21300000, guid: e73cd7e2a8384bc692016e0fef8bde49, type: 3}
+    backSprite: {fileID: 21300000, guid: 52bf06fac2974dbe82c62f292773210d, type: 3}
+    grade: 0
+    type: 4
+  - id: vileplume
+    displayName: "\uB77C\uD50C\uB808\uC2DC\uC544"
+    sprite: {fileID: 21300000, guid: 74556d13503547d0a860a08c9f57ffb7, type: 3}
+    backSprite: {fileID: 21300000, guid: 2e95d0a045f1414ab8636668d24a0837, type: 3}
+    grade: 1
+    type: 4
+  - id: paras
+    displayName: "\uD30C\uB77C\uC2A4"
+    sprite: {fileID: 21300000, guid: 1ba20ef4a09b45839d49572d5f2f2795, type: 3}
+    backSprite: {fileID: 21300000, guid: 05f62a73faea40fc9b6282aebb325234, type: 3}
+    grade: 0
+    type: 11
+  - id: parasect
+    displayName: "\uD30C\uB77C\uC139\uD2B8"
+    sprite: {fileID: 21300000, guid: e3fdc834e4ce4d5c82ec6396e8f2a242, type: 3}
+    backSprite: {fileID: 21300000, guid: fdc97c7c208348018978533d1d019f99, type: 3}
+    grade: 1
+    type: 11
+  - id: venonat
+    displayName: "\uCF58\uD321"
+    sprite: {fileID: 21300000, guid: de90ec43ee6149c8806e90dbd4ab776c, type: 3}
+    backSprite: {fileID: 21300000, guid: b1ee01ff47a54991972375a5841460ee, type: 3}
+    grade: 0
+    type: 11
+  - id: venomoth
+    displayName: "\uB3C4\uB098\uB9AC"
+    sprite: {fileID: 21300000, guid: 5f711cc64bae4376a0cf3ae7e73b6c02, type: 3}
+    backSprite: {fileID: 21300000, guid: d9471e5b17f044699484082f452b52d1, type: 3}
+    grade: 1
+    type: 11
+  - id: diglett
+    displayName: "\uB514\uADF8\uB2E4"
+    sprite: {fileID: 21300000, guid: 176a302ca5a04272b896984bffe17f8e, type: 3}
+    backSprite: {fileID: 21300000, guid: 3d7138f2cb3447f5b5c21d00f40788c7, type: 3}
+    grade: 0
+    type: 8
+  - id: dugtrio
+    displayName: "\uB2E5\uD2B8\uB9AC\uC624"
+    sprite: {fileID: 21300000, guid: 00e70c9061a04bae82abafc5e37abd6d, type: 3}
+    backSprite: {fileID: 21300000, guid: 6b624226a0904ef4a5c0abc97e943b2c, type: 3}
+    grade: 1
+    type: 8
+  - id: meowth
+    displayName: "\uB098\uC639"
+    sprite: {fileID: 21300000, guid: c447a89737fa4007aee32a30381d958f, type: 3}
+    backSprite: {fileID: 21300000, guid: 0274240e3988411b846a94d16f696f07, type: 3}
+    grade: 0
+    type: 0
+  - id: persian
+    displayName: "\uD398\uB974\uC2DC\uC628"
+    sprite: {fileID: 21300000, guid: ac199505f64c4fd8b1ad19bb6b3cb28a, type: 3}
+    backSprite: {fileID: 21300000, guid: 0adf0d5cc9ec4b6aad0d59a55a2bc8c9, type: 3}
+    grade: 1
+    type: 0
+  - id: psyduck
+    displayName: "\uACE0\uB77C\uD30C\uB355"
+    sprite: {fileID: 21300000, guid: 69e75c6e050f46eb8a1de06e37189ffd, type: 3}
+    backSprite: {fileID: 21300000, guid: 1b4b84a3fc90499a80b356599331d771, type: 3}
+    grade: 2
+    type: 2
+  - id: golduck
+    displayName: "\uACE8\uB355"
+    sprite: {fileID: 21300000, guid: d7c0c62dc0444506bda8f9acc54b8562, type: 3}
+    backSprite: {fileID: 21300000, guid: 2a04c44cf43d4b6f9868326170758881, type: 3}
+    grade: 1
+    type: 2
+  - id: mankey
+    displayName: "\uB9DD\uD0A4"
+    sprite: {fileID: 21300000, guid: ba8b0e341998438181e102f39bff1867, type: 3}
+    backSprite: {fileID: 21300000, guid: c4cc2638be34417a9ae2e711991cf66f, type: 3}
+    grade: 0
+    type: 6
+  - id: primeape
+    displayName: "\uC131\uC6D0\uC22D"
+    sprite: {fileID: 21300000, guid: 34e72a6b7faa4c208ebb557927ba0667, type: 3}
+    backSprite: {fileID: 21300000, guid: 109e3b59b7834479824150bab42453cb, type: 3}
+    grade: 1
+    type: 6
+  - id: growlithe
+    displayName: "\uAC00\uB514"
+    sprite: {fileID: 21300000, guid: a30f076214124c9a876d88494a053396, type: 3}
+    backSprite: {fileID: 21300000, guid: b239e5aef71a4a1eab813a23efa78a3c, type: 3}
+    grade: 0
+    type: 1
+  - id: arcanine
+    displayName: "\uC708\uB514"
+    sprite: {fileID: 21300000, guid: 641df1fa302449a4aed3cb0ec2c85926, type: 3}
+    backSprite: {fileID: 21300000, guid: 4980a454e8a94401becdfcf7148709e7, type: 3}
+    grade: 1
+    type: 1
+  - id: poliwag
+    displayName: "\uBC1C\uCC59\uC774"
+    sprite: {fileID: 21300000, guid: 7585b9298cdc4eb89cfa8912fc873a0e, type: 3}
+    backSprite: {fileID: 21300000, guid: 6a8cdd53da244ec0a9ea6d85e5d2ac97, type: 3}
+    grade: 0
+    type: 2
+  - id: poliwhirl
+    displayName: "\uC288\uB959\uCC59\uC774"
+    sprite: {fileID: 21300000, guid: 1663388dbe954ed395d1584909587a1b, type: 3}
+    backSprite: {fileID: 21300000, guid: 98bba73f396c420f8d3980092339a0a7, type: 3}
+    grade: 1
+    type: 2
+  - id: poliwrath
+    displayName: "\uAC15\uCC59\uC774"
+    sprite: {fileID: 21300000, guid: d3176a8bf41b4c3ca650f70a4c4afc82, type: 3}
+    backSprite: {fileID: 21300000, guid: a92c6f33c94849c5a2701541ba873fe1, type: 3}
+    grade: 1
+    type: 2
+  - id: abra
+    displayName: "\uCE90\uC774\uC2DC"
+    sprite: {fileID: 21300000, guid: 66f697f741f74796b834abb688fdb576, type: 3}
+    backSprite: {fileID: 21300000, guid: 6cdf4c137b174ad9ad627f4ea0184dee, type: 3}
+    grade: 0
+    type: 10
+  - id: kadabra
+    displayName: "\uC724\uAC94\uB77C"
+    sprite: {fileID: 21300000, guid: 0e97a392fc5d48dc97116544db9b6f29, type: 3}
+    backSprite: {fileID: 21300000, guid: 9439fd5ac3c84d48ac76f3a5f4304ed8, type: 3}
+    grade: 1
+    type: 10
+  - id: alakazam
+    displayName: "\uD6C4\uB518"
+    sprite: {fileID: 21300000, guid: 12ebe72417604f33b3c17f4b0a2366cc, type: 3}
+    backSprite: {fileID: 21300000, guid: c9b3e6970a384823ba994aea2d733a3d, type: 3}
+    grade: 1
+    type: 10
+  - id: machop
+    displayName: "\uC54C\uD1B5\uBAAC"
+    sprite: {fileID: 21300000, guid: 0534dc8fb3374f909dd9e01665b80dc2, type: 3}
+    backSprite: {fileID: 21300000, guid: fc9f2039b8ae437ab54e25edbc68bbe1, type: 3}
+    grade: 0
+    type: 6
+  - id: machoke
+    displayName: "\uADFC\uC721\uBAAC"
+    sprite: {fileID: 21300000, guid: cf3d0ae7cc1b48fc914b517935fdddec, type: 3}
+    backSprite: {fileID: 21300000, guid: 0da33335a2f24590a4897ad6bfcbe0a4, type: 3}
+    grade: 1
+    type: 6
+  - id: machamp
+    displayName: "\uAD34\uB825\uBAAC"
+    sprite: {fileID: 21300000, guid: 12d1d893ed6b408a85f52bb324fa920f, type: 3}
+    backSprite: {fileID: 21300000, guid: e460e1c5a43c423f83db2a703126cf80, type: 3}
+    grade: 2
+    type: 6
+  - id: bellsprout
+    displayName: "\uBAA8\uB2E4\uD53C"
+    sprite: {fileID: 21300000, guid: 5aa1ba67358e4a7aad507390f746eb43, type: 3}
+    backSprite: {fileID: 21300000, guid: 182f665c26bc4894a257d98a57f3fb2b, type: 3}
+    grade: 0
+    type: 4
+  - id: weepinbell
+    displayName: "\uC6B0\uCE20\uB3D9"
+    sprite: {fileID: 21300000, guid: 47080e68f8d34a3cbcfb2d612f7f5d35, type: 3}
+    backSprite: {fileID: 21300000, guid: 88277fbe0e5249e4806e3b26c4f421d5, type: 3}
+    grade: 0
+    type: 4
+  - id: victreebel
+    displayName: "\uC6B0\uCE20\uBCF4\uD2B8"
+    sprite: {fileID: 21300000, guid: 1b643651a770432181bd5524fcdef1f4, type: 3}
+    backSprite: {fileID: 21300000, guid: f458fd1441014d53a8e1708caf7c0f40, type: 3}
+    grade: 1
+    type: 4
+  - id: tentacool
+    displayName: "\uC655\uB208\uD574"
+    sprite: {fileID: 21300000, guid: a33d760b791a445891c7fab11c26234b, type: 3}
+    backSprite: {fileID: 21300000, guid: 9539db7efa364e16a8c99a8b571a52c2, type: 3}
+    grade: 0
+    type: 2
+  - id: tentacruel
+    displayName: "\uB3C5\uD30C\uB9AC"
+    sprite: {fileID: 21300000, guid: 0b213ec6e6c64db3a93200e6caa99767, type: 3}
+    backSprite: {fileID: 21300000, guid: 0d4d671caaf64162906ac2c162f36739, type: 3}
+    grade: 1
+    type: 2
+  - id: geodude
+    displayName: "\uAF2C\uB9C8\uB3CC"
+    sprite: {fileID: 21300000, guid: e7950e4bd4344de29a017581072612c7, type: 3}
+    backSprite: {fileID: 21300000, guid: eeac1c2050fa44238305e63b12db8ae4, type: 3}
+    grade: 0
+    type: 12
+  - id: graveler
+    displayName: "\uB370\uAD6C\uB9AC"
+    sprite: {fileID: 21300000, guid: 19f52673591d4d15880e533800212252, type: 3}
+    backSprite: {fileID: 21300000, guid: 69704db717e544a3909fe10cda2ff2c9, type: 3}
+    grade: 0
+    type: 12
+  - id: golem
+    displayName: "\uB531\uAD6C\uB9AC"
+    sprite: {fileID: 21300000, guid: a8d4deb690d74f9cba351c0080316b9b, type: 3}
+    backSprite: {fileID: 21300000, guid: 36e40c787c2f44f99f8ac8f6c7eefe89, type: 3}
+    grade: 1
+    type: 12
+  - id: ponyta
+    displayName: "\uD3EC\uB2C8\uD0C0"
+    sprite: {fileID: 21300000, guid: 81fe1c68b8b74d9c8923d95a90e7788f, type: 3}
+    backSprite: {fileID: 21300000, guid: 7205b15895ae4189971f34cc18078f18, type: 3}
+    grade: 0
+    type: 1
+  - id: rapidash
+    displayName: "\uB0A0\uC329\uB9C8"
+    sprite: {fileID: 21300000, guid: 19b46c6bd2c8484796b9a30f225593bb, type: 3}
+    backSprite: {fileID: 21300000, guid: ff52e9751bac4e499f5b1fe422f492f5, type: 3}
+    grade: 1
+    type: 1
+  - id: slowpoke
+    displayName: "\uC57C\uB3C8"
+    sprite: {fileID: 21300000, guid: 85ede3f80c034de59865ea201336d1f8, type: 3}
+    backSprite: {fileID: 21300000, guid: 5828a02ca93d4036a3223368a829ca8e, type: 3}
+    grade: 0
+    type: 2
+  - id: slowbro
+    displayName: "\uC57C\uB3C4\uB780"
+    sprite: {fileID: 21300000, guid: a442550e5c1745e19bdf200ba2649016, type: 3}
+    backSprite: {fileID: 21300000, guid: 6be67e3a4ef9470c9021a1e3411e7a04, type: 3}
+    grade: 1
+    type: 2
+  - id: magnemite
+    displayName: "\uCF54\uC77C"
+    sprite: {fileID: 21300000, guid: d09be307b5a8436088317758b9a8efd7, type: 3}
+    backSprite: {fileID: 21300000, guid: aca56221fb774478820fbd959b41438c, type: 3}
+    grade: 0
+    type: 3
+  - id: magneton
+    displayName: "\uB808\uC5B4\uCF54\uC77C"
+    sprite: {fileID: 21300000, guid: 7277b34bbdcd4dc8b201c989f9883bce, type: 3}
+    backSprite: {fileID: 21300000, guid: 9ac757683d294060b512d19d11863b6b, type: 3}
+    grade: 1
+    type: 3
+  - id: farfetchd
+    displayName: "\uD30C\uC624\uB9AC"
+    sprite: {fileID: 21300000, guid: 2d431d7d14914cf984e3127ebb572bb0, type: 3}
+    backSprite: {fileID: 21300000, guid: 0ce85a7a5155404988df6912932bb554, type: 3}
+    grade: 0
+    type: 0
+  - id: doduo
+    displayName: "\uB450\uB450"
+    sprite: {fileID: 21300000, guid: d11183abfc8544938c85abed5f542c83, type: 3}
+    backSprite: {fileID: 21300000, guid: d694ea4ad6524801baeca51277253c34, type: 3}
+    grade: 0
+    type: 0
+  - id: dodrio
+    displayName: "\uB450\uD2B8\uB9AC\uC624"
+    sprite: {fileID: 21300000, guid: 918e9c4e2a034e56bff0b5a7cb376bba, type: 3}
+    backSprite: {fileID: 21300000, guid: 6c14413540864d61b9a88e4bad604ddd, type: 3}
+    grade: 1
+    type: 0
+  - id: seel
+    displayName: "\uC96C\uC96C"
+    sprite: {fileID: 21300000, guid: 016a0ee84c6d4c3db71d2a15bcc11906, type: 3}
+    backSprite: {fileID: 21300000, guid: b0e9fc0e7ea647f38025111ee5f78d2c, type: 3}
+    grade: 0
+    type: 2
+  - id: dewgong
+    displayName: "\uC96C\uB808\uACE4"
+    sprite: {fileID: 21300000, guid: 66573399178c495ea29b9c23939e73fc, type: 3}
+    backSprite: {fileID: 21300000, guid: 48ba6e093e7d4ac7975208313800cc43, type: 3}
+    grade: 1
+    type: 2
+  - id: grimer
+    displayName: "\uC9C8\uD37D\uC774"
+    sprite: {fileID: 21300000, guid: 285fecb9c7af411899096f6293684edf, type: 3}
+    backSprite: {fileID: 21300000, guid: 5a45955d39704a0c983a632583d03bb4, type: 3}
+    grade: 0
+    type: 7
+  - id: muk
+    displayName: "\uC9C8\uBED0\uAE30"
+    sprite: {fileID: 21300000, guid: 90842273f3ab4ace998f78d3abef55e4, type: 3}
+    backSprite: {fileID: 21300000, guid: f83aa79be9074723a6e5b39829a4c6af, type: 3}
+    grade: 1
+    type: 7
+  - id: shellder
+    displayName: "\uC140\uB7EC"
+    sprite: {fileID: 21300000, guid: 65bb268aad264d44a9a1d6ec86fea1fb, type: 3}
+    backSprite: {fileID: 21300000, guid: ef7b2f0b0e2b4ed0ae046b60783e3afd, type: 3}
+    grade: 0
+    type: 2
+  - id: cloyster
+    displayName: "\uD30C\uB974\uC140"
+    sprite: {fileID: 21300000, guid: 980ee307c40f4b46acbe564e452f7050, type: 3}
+    backSprite: {fileID: 21300000, guid: c8c396f0fe31464d9f7d7fff8a368ac1, type: 3}
+    grade: 1
+    type: 2
+  - id: gastly
+    displayName: "\uACE0\uC624\uC2A4"
+    sprite: {fileID: 21300000, guid: f9bb9a2ccf7e492f94ae0b3d7099bbe2, type: 3}
+    backSprite: {fileID: 21300000, guid: d7e8829196554fd4bfca9a4045ed02fa, type: 3}
+    grade: 0
+    type: 13
+  - id: haunter
+    displayName: "\uACE0\uC6B0\uC2A4\uD2B8"
+    sprite: {fileID: 21300000, guid: 4d4f14636b40485abf750a4c63e27d98, type: 3}
+    backSprite: {fileID: 21300000, guid: 79e5596865d3446f90b248042a665e9e, type: 3}
+    grade: 1
+    type: 13
+  - id: gengar
+    displayName: "\uD32C\uD140"
+    sprite: {fileID: 21300000, guid: 5c7ac46a060d4d97912c2e5fde42608f, type: 3}
+    backSprite: {fileID: 21300000, guid: bb2d2d3d4c5e4578a1a04cf9606f2412, type: 3}
+    grade: 2
+    type: 13
+  - id: onix
+    displayName: "\uB871\uC2A4\uD1A4"
+    sprite: {fileID: 21300000, guid: 0e8e6aafd4ac4fcca932267bb9de9189, type: 3}
+    backSprite: {fileID: 21300000, guid: f96fad86538343ec9fe97642e35cf034, type: 3}
+    grade: 0
+    type: 12
+  - id: drowzee
+    displayName: "\uC2AC\uB9AC\uD504"
+    sprite: {fileID: 21300000, guid: dfc926c0facd436f80b352d27709bc7d, type: 3}
+    backSprite: {fileID: 21300000, guid: 4523a4eea4804e459225555502e71421, type: 3}
+    grade: 0
+    type: 10
+  - id: hypno
+    displayName: "\uC2AC\uB9AC\uD37C"
+    sprite: {fileID: 21300000, guid: 65f20be23a464718a011aae553b948ca, type: 3}
+    backSprite: {fileID: 21300000, guid: 0e1c7599f3874cdfb5d0376f71197cbb, type: 3}
+    grade: 1
+    type: 10
+  - id: krabby
+    displayName: "\uD06C\uB7A9"
+    sprite: {fileID: 21300000, guid: f8ef6f56a17d40acae20312a7caa5d1a, type: 3}
+    backSprite: {fileID: 21300000, guid: 182f282c05e54da880046fd258f35c18, type: 3}
+    grade: 0
+    type: 2
+  - id: kingler
+    displayName: "\uD0B9\uD06C\uB7A9"
+    sprite: {fileID: 21300000, guid: 086a0a0eeaa149d2949f0402118665ce, type: 3}
+    backSprite: {fileID: 21300000, guid: f13a6f3b03914354a77076935d57379b, type: 3}
+    grade: 1
+    type: 2
+  - id: voltorb
+    displayName: "\uCC0C\uB9AC\uB9AC\uACF5"
+    sprite: {fileID: 21300000, guid: 85cbf8290277417399d3c5670b6f3494, type: 3}
+    backSprite: {fileID: 21300000, guid: 0cf39215963b451abab2f99b016529cd, type: 3}
+    grade: 0
+    type: 3
+  - id: electrode
+    displayName: "\uBD90\uBCFC"
+    sprite: {fileID: 21300000, guid: dd0599e6784f4ceb8c6be3111f08620e, type: 3}
+    backSprite: {fileID: 21300000, guid: c877cf119588494bb6e89b5c0a6df3f9, type: 3}
+    grade: 1
+    type: 3
+  - id: exeggcute
+    displayName: "\uC544\uB77C\uB9AC"
+    sprite: {fileID: 21300000, guid: 6ea9ad3ee06544189fb27b2c1b3deb8a, type: 3}
+    backSprite: {fileID: 21300000, guid: 6b2b5fdb2fa648a4898a166962d6b52b, type: 3}
+    grade: 0
+    type: 4
+  - id: exeggutor
+    displayName: "\uB098\uC2DC"
+    sprite: {fileID: 21300000, guid: d27e3a8ac3a549098072a69eeb8ca8d9, type: 3}
+    backSprite: {fileID: 21300000, guid: 2449a582f25845aa9f6af98619db038d, type: 3}
+    grade: 1
+    type: 4
+  - id: cubone
+    displayName: "\uD0D5\uAD6C\uB9AC"
+    sprite: {fileID: 21300000, guid: 8cd0e6e0c83b4721b563470b8a9fae68, type: 3}
+    backSprite: {fileID: 21300000, guid: bc5236f719724d1f9b391d096c5268ed, type: 3}
+    grade: 0
+    type: 8
+  - id: marowak
+    displayName: "\uD145\uAD6C\uB9AC"
+    sprite: {fileID: 21300000, guid: c57484621bb34bbf88f5c83a2a3f827c, type: 3}
+    backSprite: {fileID: 21300000, guid: 2ff4408236904a45b4dcb58da6e46013, type: 3}
+    grade: 1
+    type: 8
+  - id: hitmonlee
+    displayName: "\uC2DC\uB77C\uC18C\uBAAC"
+    sprite: {fileID: 21300000, guid: 2edd04ccbd7245c299c8d74780e2adb7, type: 3}
+    backSprite: {fileID: 21300000, guid: 396dddb587524043be95f9aaa96dfb40, type: 3}
+    grade: 0
+    type: 6
+  - id: hitmonchan
+    displayName: "\uD64D\uC218\uBAAC"
+    sprite: {fileID: 21300000, guid: 32372905a30f4339be7696ff88a3ffa6, type: 3}
+    backSprite: {fileID: 21300000, guid: 4b34939f35c44e04a2e9c4b99716ffba, type: 3}
+    grade: 0
+    type: 6
+  - id: lickitung
+    displayName: "\uB0B4\uB8E8\uBBF8"
+    sprite: {fileID: 21300000, guid: e1d059e35117475ab12e8dd159b2e995, type: 3}
+    backSprite: {fileID: 21300000, guid: 0b6df5793f88438dadb96326e7e2a709, type: 3}
+    grade: 0
+    type: 0
+  - id: koffing
+    displayName: "\uB610\uAC00\uC2A4"
+    sprite: {fileID: 21300000, guid: 5e1e1c4dffcf4c7c9898b4a9efdb392e, type: 3}
+    backSprite: {fileID: 21300000, guid: 13afbbf85b444da796eea1ff6cd19e2b, type: 3}
+    grade: 0
+    type: 7
+  - id: weezing
+    displayName: "\uB610\uB3C4\uAC00\uC2A4"
+    sprite: {fileID: 21300000, guid: 0f55e7e1279b4164acc203eebc6e6d8f, type: 3}
+    backSprite: {fileID: 21300000, guid: 8800eed94ef145788e0535daeb19da1d, type: 3}
+    grade: 1
+    type: 7
+  - id: rhyhorn
+    displayName: "\uBFD4\uCE74\uB178"
+    sprite: {fileID: 21300000, guid: e9422e297290419c84105510558c721e, type: 3}
+    backSprite: {fileID: 21300000, guid: 6c59be3e022b4e7bb3b526f813b06837, type: 3}
+    grade: 0
+    type: 8
+  - id: rhydon
+    displayName: "\uCF54\uBFCC\uB9AC"
+    sprite: {fileID: 21300000, guid: b4c95867be8c4a5580c9799705f8abd0, type: 3}
+    backSprite: {fileID: 21300000, guid: 534b19c5a399411499564764d95e61f4, type: 3}
+    grade: 1
+    type: 8
+  - id: chansey
+    displayName: "\uB7ED\uD0A4"
+    sprite: {fileID: 21300000, guid: 15c416f38fc04eec943eb5e8739364d7, type: 3}
+    backSprite: {fileID: 21300000, guid: ebfb5b7531314b929a3329956043e772, type: 3}
+    grade: 0
+    type: 0
+  - id: tangela
+    displayName: "\uB369\uCFE0\uB9AC"
+    sprite: {fileID: 21300000, guid: 71fb887c4f6d47d6bd3626d09ff30caa, type: 3}
+    backSprite: {fileID: 21300000, guid: f56f15d1b91f4c85a86dbcc8a319de9c, type: 3}
+    grade: 0
+    type: 4
+  - id: kangaskhan
+    displayName: "\uCEA5\uCE74"
+    sprite: {fileID: 21300000, guid: 00fdd1d4ae67422d97c4eafb95a61c40, type: 3}
+    backSprite: {fileID: 21300000, guid: d9d5ed5caad14394b52bb089dc431960, type: 3}
+    grade: 1
+    type: 0
+  - id: horsea
+    displayName: "\uC3D8\uB4DC\uB77C"
+    sprite: {fileID: 21300000, guid: c70c774aaaa94c3d937964e213e15910, type: 3}
+    backSprite: {fileID: 21300000, guid: d98088d62b8e4c45b961505da9219bb2, type: 3}
+    grade: 0
+    type: 2
+  - id: seadra
+    displayName: "\uC2DC\uB4DC\uB77C"
+    sprite: {fileID: 21300000, guid: 20e8f6bcbfd54434964ea694a7310aa2, type: 3}
+    backSprite: {fileID: 21300000, guid: b5bf91a8b5364a908132ddbbf253cba4, type: 3}
+    grade: 0
+    type: 2
+  - id: goldeen
+    displayName: "\uCF58\uCE58"
+    sprite: {fileID: 21300000, guid: bfbcaf1163ca4428ac7a53d80d5882bb, type: 3}
+    backSprite: {fileID: 21300000, guid: 094134f6a2e34902a117dc1e0e5b2ea9, type: 3}
+    grade: 0
+    type: 2
+  - id: seaking
+    displayName: "\uC655\uCF58\uCE58"
+    sprite: {fileID: 21300000, guid: 9efa093b6d3943f88571462f93da9ca1, type: 3}
+    backSprite: {fileID: 21300000, guid: 7e84543008bb4ac5894da1e2c24760a6, type: 3}
+    grade: 0
+    type: 2
+  - id: staryu
+    displayName: "\uBCC4\uAC00\uC0AC\uB9AC"
+    sprite: {fileID: 21300000, guid: 4a766d291b614f248b948fb2f68e987a, type: 3}
+    backSprite: {fileID: 21300000, guid: 063a35b9ba8549ea9272b7f74360f8c6, type: 3}
+    grade: 0
+    type: 2
+  - id: starmie
+    displayName: "\uC544\uCFE0\uC2A4\uD0C0"
+    sprite: {fileID: 21300000, guid: 8e645b16ffef4c22b88cc733952cb757, type: 3}
+    backSprite: {fileID: 21300000, guid: 28480f8e7ea84af2ac15a3a49af08013, type: 3}
+    grade: 1
+    type: 2
+  - id: mr-mime
+    displayName: "\uB9C8\uC784\uB9E8"
+    sprite: {fileID: 21300000, guid: 1a6804ef73854eb4927959a82f65d2c6, type: 3}
+    backSprite: {fileID: 21300000, guid: 7eb23ebec086439caa9ea84215c30ca1, type: 3}
+    grade: 0
+    type: 10
+  - id: scyther
+    displayName: "\uC2A4\uB77C\uD06C"
+    sprite: {fileID: 21300000, guid: 363118b933bc40ae881f9ae179b93c8d, type: 3}
+    backSprite: {fileID: 21300000, guid: 46fed5b6ef0340aaa8e6a8dcb556e642, type: 3}
+    grade: 0
+    type: 11
+  - id: jynx
+    displayName: "\uB8E8\uC8FC\uB77C"
+    sprite: {fileID: 21300000, guid: 5821b718dec447d780d08bebde9e5454, type: 3}
+    backSprite: {fileID: 21300000, guid: aeae6e9d5fcb488ba7111bc1db7038dd, type: 3}
+    grade: 0
+    type: 5
+  - id: electabuzz
+    displayName: "\uC5D0\uB808\uBE0C"
+    sprite: {fileID: 21300000, guid: b798fbee3bf847ca9ca50ce9c4965892, type: 3}
+    backSprite: {fileID: 21300000, guid: 55fade65b6614e1f92038420bde8cf5c, type: 3}
+    grade: 1
+    type: 3
+  - id: magmar
+    displayName: "\uB9C8\uADF8\uB9C8"
+    sprite: {fileID: 21300000, guid: 930a972b8bef4e1bb7c6d1bc7ce79c27, type: 3}
+    backSprite: {fileID: 21300000, guid: 61a96c26e2044d098e9c5a99e2fa2da9, type: 3}
+    grade: 1
+    type: 1
+  - id: pinsir
+    displayName: "\uC058\uC0AC\uC774\uC800"
+    sprite: {fileID: 21300000, guid: 67e8b0587dc34ee7aa3e3e0519009b08, type: 3}
+    backSprite: {fileID: 21300000, guid: 94b9c71d2a2f478eae2af1af0baefa6d, type: 3}
+    grade: 1
+    type: 11
+  - id: tauros
+    displayName: "\uCF04\uD0C0\uB85C\uC2A4"
+    sprite: {fileID: 21300000, guid: 72985d0ea7c043b887c17085df2f0015, type: 3}
+    backSprite: {fileID: 21300000, guid: 4d7f2c8e14e447ed96630b6638dc5882, type: 3}
+    grade: 1
+    type: 0
+  - id: magikarp
+    displayName: "\uC789\uC5B4\uD0B9"
+    sprite: {fileID: 21300000, guid: edd68f76a3124e4b95286afac157d362, type: 3}
+    backSprite: {fileID: 21300000, guid: 0896ca58728e45b598b1aca127b75414, type: 3}
+    grade: 0
+    type: 2
+  - id: gyarados
+    displayName: "\uAC38\uB77C\uB3C4\uC2A4"
+    sprite: {fileID: 21300000, guid: a806f7dbd50c44ebb589527f2a88f9b9, type: 3}
+    backSprite: {fileID: 21300000, guid: f8add8c99ad24489ab2c55fc2bcda86a, type: 3}
+    grade: 2
+    type: 2
+  - id: lapras
+    displayName: "\uB77C\uD504\uB77C\uC2A4"
+    sprite: {fileID: 21300000, guid: ab8b91b43ac44b9bbe2569f92111fe1f, type: 3}
+    backSprite: {fileID: 21300000, guid: 37210fe057704a90b7d2c19f066ce194, type: 3}
+    grade: 2
+    type: 2
+  - id: ditto
+    displayName: "\uBA54\uD0C0\uBABD"
+    sprite: {fileID: 21300000, guid: be33a1a085af4d499ab9c1559cf211da, type: 3}
+    backSprite: {fileID: 21300000, guid: b73db78db58741cb8aaf6e3dc47c82ad, type: 3}
+    grade: 2
+    type: 0
+  - id: eevee
+    displayName: "\uC774\uBE0C\uC774"
+    sprite: {fileID: 21300000, guid: 24a23f34d8ea43798fc249033f575894, type: 3}
+    backSprite: {fileID: 21300000, guid: 8c49f46431004fceb53cbc8577c5ede4, type: 3}
+    grade: 1
+    type: 0
+  - id: vaporeon
+    displayName: "\uC0E4\uBBF8\uB4DC"
+    sprite: {fileID: 21300000, guid: 220e928fbb014189b253f1b080716b3e, type: 3}
+    backSprite: {fileID: 21300000, guid: 4e1331e12776412292a18a1e44d70170, type: 3}
+    grade: 2
+    type: 2
+  - id: jolteon
+    displayName: "\uC96C\uD53C\uC36C\uB354"
+    sprite: {fileID: 21300000, guid: afaf50ca627845fe945f71add85f7089, type: 3}
+    backSprite: {fileID: 21300000, guid: 412fa8ddf0574a3c80d828a32412fbaf, type: 3}
+    grade: 2
+    type: 3
+  - id: flareon
+    displayName: "\uBD80\uC2A4\uD130"
+    sprite: {fileID: 21300000, guid: e7eafa018c3d418db4e51d56ade5b588, type: 3}
+    backSprite: {fileID: 21300000, guid: e22a1f4a27b94e2d8eb2586a35066387, type: 3}
+    grade: 2
+    type: 1
+  - id: porygon
+    displayName: "\uD3F4\uB9AC\uACE4"
+    sprite: {fileID: 21300000, guid: 533a6d90b6b14d26a5562f8ce095109f, type: 3}
+    backSprite: {fileID: 21300000, guid: 99ce36aed6914601aa7c686c967c4fc2, type: 3}
+    grade: 0
+    type: 0
+  - id: omanyte
+    displayName: "\uC554\uB098\uC774\uD2B8"
+    sprite: {fileID: 21300000, guid: 08aa57a4f66e4cffbf812b6a1b2d821c, type: 3}
+    backSprite: {fileID: 21300000, guid: f8cb4615ef9f4a3f97f34e44916dba98, type: 3}
+    grade: 0
+    type: 12
+  - id: omastar
+    displayName: "\uC554\uC2A4\uD0C0"
+    sprite: {fileID: 21300000, guid: 5b80e329944149f2ae27c5ba51d2f7ea, type: 3}
+    backSprite: {fileID: 21300000, guid: 1260dc59cf9545f392168a0ecfe1f07b, type: 3}
+    grade: 1
+    type: 12
+  - id: kabuto
+    displayName: "\uD22C\uAD6C"
+    sprite: {fileID: 21300000, guid: 25056dbc313e46b68b808956933f960e, type: 3}
+    backSprite: {fileID: 21300000, guid: 3b38dc7f93624e52afd5ea1a44e1d9b5, type: 3}
+    grade: 0
+    type: 12
+  - id: kabutops
+    displayName: "\uD22C\uAD6C\uD478\uC2A4"
+    sprite: {fileID: 21300000, guid: ee568968bcec4bbca1987062ac0ab751, type: 3}
+    backSprite: {fileID: 21300000, guid: dce944ad705a40f99c4e5fbeac711bf5, type: 3}
+    grade: 1
+    type: 12
+  - id: aerodactyl
+    displayName: "\uD504\uD14C\uB77C"
+    sprite: {fileID: 21300000, guid: b7b3a030c2fc4f4a813169c94eee261b, type: 3}
+    backSprite: {fileID: 21300000, guid: 1b12fe880c0b414fb420f9b4fc9d9809, type: 3}
+    grade: 1
+    type: 12
+  - id: snorlax
+    displayName: "\uC7A0\uB9CC\uBCF4"
+    sprite: {fileID: 21300000, guid: 8e35612654544d2e9b106eb3f9044b90, type: 3}
+    backSprite: {fileID: 21300000, guid: 8c781f7b65344c7b86d02525c78bf829, type: 3}
+    grade: 2
+    type: 0
+  - id: articuno
+    displayName: "\uD504\uB9AC\uC838"
+    sprite: {fileID: 21300000, guid: 44395e999eba4210969b0f977faac210, type: 3}
+    backSprite: {fileID: 21300000, guid: 3e60c2805281422a8edcf63074e81cf6, type: 3}
+    grade: 3
+    type: 5
+  - id: zapdos
+    displayName: "\uC36C\uB354"
+    sprite: {fileID: 21300000, guid: d4152009060449d7b12e275263c25cc2, type: 3}
+    backSprite: {fileID: 21300000, guid: ab3fa1b1c0df4ea58f6e78732020cd0c, type: 3}
+    grade: 3
+    type: 3
+  - id: moltres
+    displayName: "\uD30C\uC774\uC5B4"
+    sprite: {fileID: 21300000, guid: eb4f6f801773491a9e4a14d1309707f4, type: 3}
+    backSprite: {fileID: 21300000, guid: ba84e1189cf245dd918217d30dffa914, type: 3}
+    grade: 3
+    type: 1
+  - id: dratini
+    displayName: "\uBBF8\uB1FD"
+    sprite: {fileID: 21300000, guid: f931763c00a54277a4ae3afe66d09a9f, type: 3}
+    backSprite: {fileID: 21300000, guid: bfb0d333d69e446192d6db588696eea8, type: 3}
+    grade: 0
+    type: 14
+  - id: dragonair
+    displayName: "\uC2E0\uB1FD"
+    sprite: {fileID: 21300000, guid: 3e509b3c18cc443dbb04555560853348, type: 3}
+    backSprite: {fileID: 21300000, guid: a4147f286f184921890efe6d04f4c4d9, type: 3}
+    grade: 1
+    type: 14
+  - id: dragonite
+    displayName: "\uB9DD\uB098\uB1FD"
+    sprite: {fileID: 21300000, guid: a14783d4a2874687ac8749eb0d28bc48, type: 3}
+    backSprite: {fileID: 21300000, guid: b354717da64749f5903f798e0b6ca84a, type: 3}
+    grade: 2
+    type: 14
+  - id: mewtwo
+    displayName: "\uBBA4\uCE20"
+    sprite: {fileID: 21300000, guid: 1c645ba666184225907c4e0c2bd5cc8c, type: 3}
+    backSprite: {fileID: 21300000, guid: 3b16b81b90464e0192f73e9acfdfecd6, type: 3}
+    grade: 4
+    type: 10
+  - id: mew
+    displayName: "\uBBA4"
+    sprite: {fileID: 21300000, guid: cd06b1623ccd455b914683fdc2d079b1, type: 3}
+    backSprite: {fileID: 21300000, guid: d6d6220493fd4721af7fefcfc5455d8f, type: 3}
+    grade: 4
+    type: 10
+  - id: chikorita
+    displayName: "\uCE58\uCF54\uB9AC\uD0C0"
+    sprite: {fileID: 21300000, guid: ea46919586bc439a8ef773544ecf4bfa, type: 3}
+    backSprite: {fileID: 21300000, guid: bfe25e2a08624290b866e8c2be07d91d, type: 3}
+    grade: 0
+    type: 4
+  - id: bayleef
+    displayName: "\uBCA0\uC774\uB9AC\uD504"
+    sprite: {fileID: 21300000, guid: 995fc86312a84b02a282625d5e8044a0, type: 3}
+    backSprite: {fileID: 21300000, guid: 16d8a0244bdd4d10889d6ee735a8c1c3, type: 3}
+    grade: 1
+    type: 4
+  - id: meganium
+    displayName: "\uBA54\uAC00\uB2C8\uC6C0"
+    sprite: {fileID: 21300000, guid: ceaf694292d94ec2bf42886e40edda58, type: 3}
+    backSprite: {fileID: 21300000, guid: 71881065a53545b3a1e370066bea7a2a, type: 3}
+    grade: 2
+    type: 4
+  - id: cyndaquil
+    displayName: "\uBE0C\uCF00\uC778"
+    sprite: {fileID: 21300000, guid: 330dd97a76c04375a7cb0a933b453b96, type: 3}
+    backSprite: {fileID: 21300000, guid: 5e229885a9ff4d5495867398b2402412, type: 3}
+    grade: 0
+    type: 1
+  - id: quilava
+    displayName: "\uB9C8\uADF8\uCF00\uC778"
+    sprite: {fileID: 21300000, guid: c8b4fd34d3924d3e9042aa56b602fa37, type: 3}
+    backSprite: {fileID: 21300000, guid: 370c6528b26b4f8e8b3dfba06d8a607f, type: 3}
+    grade: 1
+    type: 1
+  - id: typhlosion
+    displayName: "\uBE14\uB808\uC774\uBC94"
+    sprite: {fileID: 21300000, guid: 63aaee0b90d6454f9d04a1be752f59bf, type: 3}
+    backSprite: {fileID: 21300000, guid: ff02eae2e5e644e2b8c44aad2447a241, type: 3}
+    grade: 2
+    type: 1
+  - id: totodile
+    displayName: "\uB9AC\uC544\uCF54"
+    sprite: {fileID: 21300000, guid: 5e491adb6e9145adbcac96293cc057cc, type: 3}
+    backSprite: {fileID: 21300000, guid: 508ab3edceae495bb37ee2b1489187a0, type: 3}
+    grade: 0
+    type: 2
+  - id: croconaw
+    displayName: "\uC5D8\uB9AC\uAC8C\uC774"
+    sprite: {fileID: 21300000, guid: 11fee2f7abac49a7ae1c3dfce4939832, type: 3}
+    backSprite: {fileID: 21300000, guid: 2ef9beb670e9430c8c80a1157a7880a5, type: 3}
+    grade: 1
+    type: 2
+  - id: feraligatr
+    displayName: "\uC7A5\uD06C\uB85C\uB2E4\uC77C"
+    sprite: {fileID: 21300000, guid: 2e893864bdb145cb8d863e54dff9faa5, type: 3}
+    backSprite: {fileID: 21300000, guid: 71ae105172cf49eaa039f2fe823be549, type: 3}
+    grade: 2
+    type: 2
+  - id: sentret
+    displayName: "\uAF2C\uB9AC\uC120"
+    sprite: {fileID: 21300000, guid: 9916bbe2c9c7491586049499da40e78b, type: 3}
+    backSprite: {fileID: 21300000, guid: d2982dcbddbe4b5c96052ef78a54a829, type: 3}
+    grade: 0
+    type: 0
+  - id: furret
+    displayName: "\uB2E4\uAF2C\uB9AC"
+    sprite: {fileID: 21300000, guid: a4310a37ec5441ea90878989b613a79d, type: 3}
+    backSprite: {fileID: 21300000, guid: a7027c7503cb4046814839a54f6ca860, type: 3}
+    grade: 1
+    type: 0
+  - id: hoothoot
+    displayName: "\uBD80\uC6B0\uBD80"
+    sprite: {fileID: 21300000, guid: 11d1c010313b4a99b24fb7b6e18ed0c0, type: 3}
+    backSprite: {fileID: 21300000, guid: 53635899865c47649b80c1293b165cdc, type: 3}
+    grade: 0
+    type: 0
+  - id: noctowl
+    displayName: "\uC57C\uBD80\uC5C9"
+    sprite: {fileID: 21300000, guid: e112b7d285d34c759b6ae6fbafabe833, type: 3}
+    backSprite: {fileID: 21300000, guid: 6d34f411f0704405b896833baa7a6972, type: 3}
+    grade: 1
+    type: 0
+  - id: ledyba
+    displayName: "\uB808\uB514\uBC14"
+    sprite: {fileID: 21300000, guid: 39cc955855cb4edcbbd525b88293989f, type: 3}
+    backSprite: {fileID: 21300000, guid: f108aa1052d74068ae5a728792369ff5, type: 3}
+    grade: 0
+    type: 11
+  - id: ledian
+    displayName: "\uB808\uB514\uC548"
+    sprite: {fileID: 21300000, guid: 18dfaab882b043deaeebb7064c6bb28d, type: 3}
+    backSprite: {fileID: 21300000, guid: 413754d2065540efbd4c8986eadb4ade, type: 3}
+    grade: 0
+    type: 11
+  - id: spinarak
+    displayName: "\uD398\uC774\uAC80"
+    sprite: {fileID: 21300000, guid: b883ea1a2612487ea0753a5e2b2c644c, type: 3}
+    backSprite: {fileID: 21300000, guid: ac43ffc15b304f81b97f14dcc9f94ead, type: 3}
+    grade: 0
+    type: 11
+  - id: ariados
+    displayName: "\uC544\uB9AC\uC544\uB3C4\uC2A4"
+    sprite: {fileID: 21300000, guid: c57cac9fff784e6e982201cb8ab1f92c, type: 3}
+    backSprite: {fileID: 21300000, guid: ff24d892c27e4e5f9d6f9cb229a9f0b8, type: 3}
+    grade: 0
+    type: 11
+  - id: crobat
+    displayName: "\uD06C\uB85C\uBC43"
+    sprite: {fileID: 21300000, guid: 30b9e998d26a4821bd9f5640cbae66a3, type: 3}
+    backSprite: {fileID: 21300000, guid: d09c6cd961d84228b14565a14f31ebef, type: 3}
+    grade: 1
+    type: 7
+  - id: chinchou
+    displayName: "\uCD08\uB77C\uAE30"
+    sprite: {fileID: 21300000, guid: 0c3568f7c0fb44eda7b70186ef8fbcda, type: 3}
+    backSprite: {fileID: 21300000, guid: 92db30115860474a992edbcd845e10ac, type: 3}
+    grade: 0
+    type: 2
+  - id: lanturn
+    displayName: "\uB79C\uD134"
+    sprite: {fileID: 21300000, guid: de230ff579924604977cdd8e9f47c29a, type: 3}
+    backSprite: {fileID: 21300000, guid: f0b85824e6574427a182ddf7ca553e37, type: 3}
+    grade: 1
+    type: 2
+  - id: pichu
+    displayName: "\uD53C\uCE04"
+    sprite: {fileID: 21300000, guid: 4d086951f643495e84ed68b529b7118f, type: 3}
+    backSprite: {fileID: 21300000, guid: 5b1c436b0ce54af8bb3fd2cea3bbcf63, type: 3}
+    grade: 0
+    type: 3
+  - id: cleffa
+    displayName: "\uC090"
+    sprite: {fileID: 21300000, guid: 711f804a9c1642c5b9300729aca368c3, type: 3}
+    backSprite: {fileID: 21300000, guid: 32ddc007ad6d48fc9a45e24aed163f1b, type: 3}
+    grade: 0
+    type: 17
+  - id: igglybuff
+    displayName: "\uD478\uD478\uB9B0"
+    sprite: {fileID: 21300000, guid: 1feb71f531df4cc9bc5e222502793a96, type: 3}
+    backSprite: {fileID: 21300000, guid: eaf182ee876f498880b130daef811362, type: 3}
+    grade: 0
+    type: 0
+  - id: togepi
+    displayName: "\uD1A0\uAC8C\uD53C"
+    sprite: {fileID: 21300000, guid: 9131856838e147cc987f348563f1bad7, type: 3}
+    backSprite: {fileID: 21300000, guid: afff765c539945dc9224c5cdc4e48fb2, type: 3}
+    grade: 0
+    type: 17
+  - id: togetic
+    displayName: "\uD1A0\uAC8C\uD2F1"
+    sprite: {fileID: 21300000, guid: 55bbb3ff0e58445fa36472d4c85c5ef0, type: 3}
+    backSprite: {fileID: 21300000, guid: 75db55607bc140169d0a047e11a8a8f1, type: 3}
+    grade: 1
+    type: 17
+  - id: natu
+    displayName: "\uB124\uC774\uD2F0"
+    sprite: {fileID: 21300000, guid: 9c57fc8d66c74df6aad8f7d7c4c12fc5, type: 3}
+    backSprite: {fileID: 21300000, guid: bfca84d8872645e1a440cbd1f86c67c3, type: 3}
+    grade: 0
+    type: 10
+  - id: xatu
+    displayName: "\uB124\uC774\uD2F0\uC624"
+    sprite: {fileID: 21300000, guid: 2bc470a4a4d6425bb2f8971d08d63833, type: 3}
+    backSprite: {fileID: 21300000, guid: 526d61932f714e7cba5f59bf509c1100, type: 3}
+    grade: 1
+    type: 10
+  - id: mareep
+    displayName: "\uBA54\uB9AC\uD504"
+    sprite: {fileID: 21300000, guid: 9be827627d97491f89e782bffd96bdac, type: 3}
+    backSprite: {fileID: 21300000, guid: 4352f900dce54dbb94d8118052a482b8, type: 3}
+    grade: 0
+    type: 3
+  - id: flaaffy
+    displayName: "\uBCF4\uC1A1\uC1A1"
+    sprite: {fileID: 21300000, guid: 0904722bf4334c57b72e09476b13a3db, type: 3}
+    backSprite: {fileID: 21300000, guid: 8c87c070c9bf47afabad0872f6f60c0b, type: 3}
+    grade: 0
+    type: 3
+  - id: ampharos
+    displayName: "\uC804\uB8E1"
+    sprite: {fileID: 21300000, guid: a05b880e96b845108f367d66136fbdaf, type: 3}
+    backSprite: {fileID: 21300000, guid: dbea76d4e1a3493f9dbe2cebc2d05147, type: 3}
+    grade: 2
+    type: 3
+  - id: bellossom
+    displayName: "\uC544\uB974\uCF54"
+    sprite: {fileID: 21300000, guid: df11497b02b44fb7b122e15d6700ea61, type: 3}
+    backSprite: {fileID: 21300000, guid: 3bd981daf64d4900827b51d453438341, type: 3}
+    grade: 1
+    type: 4
+  - id: marill
+    displayName: "\uB9C8\uB9B4"
+    sprite: {fileID: 21300000, guid: 00b072e30f464eef82dbe5a08a57fa14, type: 3}
+    backSprite: {fileID: 21300000, guid: 564d9f0d240841c593152edd44087b36, type: 3}
+    grade: 0
+    type: 2
+  - id: azumarill
+    displayName: "\uB9C8\uB9B4\uB9AC"
+    sprite: {fileID: 21300000, guid: cdfd8b10ad9a443ababc34c73282660b, type: 3}
+    backSprite: {fileID: 21300000, guid: 4bb9128ff14f489cb6bf52dcf6778f2e, type: 3}
+    grade: 1
+    type: 2
+  - id: sudowoodo
+    displayName: "\uAF2C\uC9C0\uBAA8"
+    sprite: {fileID: 21300000, guid: fa0a6892f8ab4df4b066b37c1c33dab7, type: 3}
+    backSprite: {fileID: 21300000, guid: 4c1f9e8d233e4d94bf53b338ed574e87, type: 3}
+    grade: 0
+    type: 12
+  - id: politoed
+    displayName: "\uC655\uAD6C\uB9AC"
+    sprite: {fileID: 21300000, guid: ef42c613fff3467288bca4f48873ac06, type: 3}
+    backSprite: {fileID: 21300000, guid: c4ee9924f8794e37b62090ad6a73d95a, type: 3}
+    grade: 2
+    type: 2
+  - id: hoppip
+    displayName: "\uD1B5\uD1B5\uCF54"
+    sprite: {fileID: 21300000, guid: fe05845c624e4971a912444dc0216af5, type: 3}
+    backSprite: {fileID: 21300000, guid: 641e6b17107445aebb36e9038cbae9a4, type: 3}
+    grade: 0
+    type: 4
+  - id: skiploom
+    displayName: "\uB450\uCF54"
+    sprite: {fileID: 21300000, guid: 10d9ef703c53423ab759ab215bead0db, type: 3}
+    backSprite: {fileID: 21300000, guid: 3df19915b59e462289f39505a3e1cb4f, type: 3}
+    grade: 0
+    type: 4
+  - id: jumpluff
+    displayName: "\uC19C\uC19C\uCF54"
+    sprite: {fileID: 21300000, guid: 4eb8252b68c045bfb90fbf81477536f0, type: 3}
+    backSprite: {fileID: 21300000, guid: 2d231cd6ec1244fdb75001ef9c9118fe, type: 3}
+    grade: 1
+    type: 4
+  - id: aipom
+    displayName: "\uC5D0\uC774\uD31C"
+    sprite: {fileID: 21300000, guid: 425999ef2110490683942bd4f68c36da, type: 3}
+    backSprite: {fileID: 21300000, guid: 94937e2e9593441dbd6e3dde08d0e94f, type: 3}
+    grade: 0
+    type: 0
+  - id: sunkern
+    displayName: "\uD574\uB108\uCE20"
+    sprite: {fileID: 21300000, guid: ab3da23df86c44e1869669eb5c313881, type: 3}
+    backSprite: {fileID: 21300000, guid: fc4204fc69d047c2b04725fc41a4d3bb, type: 3}
+    grade: 0
+    type: 4
+  - id: sunflora
+    displayName: "\uD574\uB8E8\uBBF8"
+    sprite: {fileID: 21300000, guid: 0998cc1eb8c44502bb6cb5eb5d3b20fc, type: 3}
+    backSprite: {fileID: 21300000, guid: e309bd7bde1045a58fb9d22a1692ee1f, type: 3}
+    grade: 0
+    type: 4
+  - id: yanma
+    displayName: "\uC655\uC790\uB9AC"
+    sprite: {fileID: 21300000, guid: 055184b9bfc741378c4efe651566c129, type: 3}
+    backSprite: {fileID: 21300000, guid: 1150384a11f843c781a75e934b68905e, type: 3}
+    grade: 0
+    type: 11
+  - id: wooper
+    displayName: "\uC6B0\uD30C"
+    sprite: {fileID: 21300000, guid: 320380e2d1e545bea1118e23fb72ff7d, type: 3}
+    backSprite: {fileID: 21300000, guid: 6d028a43884f486a92ff0c42eaf6a96f, type: 3}
+    grade: 0
+    type: 2
+  - id: quagsire
+    displayName: "\uB204\uC624"
+    sprite: {fileID: 21300000, guid: 8978a56769124678b93a01593ec690f9, type: 3}
+    backSprite: {fileID: 21300000, guid: a64cd2148b8a4d0fa7df6922cddf2d94, type: 3}
+    grade: 1
+    type: 2
+  - id: espeon
+    displayName: "\uC5D0\uBE0C\uC774"
+    sprite: {fileID: 21300000, guid: a241eed30c414c1fa506445de722be1b, type: 3}
+    backSprite: {fileID: 21300000, guid: c1efa08c6ce649c1a2fadef1f56a40e0, type: 3}
+    grade: 2
+    type: 10
+  - id: umbreon
+    displayName: "\uBE14\uB798\uD0A4"
+    sprite: {fileID: 21300000, guid: 8f781411b2fa43c58239c3b334f73d53, type: 3}
+    backSprite: {fileID: 21300000, guid: a8bd1be761f34173a131a5cc6315344e, type: 3}
+    grade: 2
+    type: 15
+  - id: murkrow
+    displayName: "\uB2C8\uB85C\uC6B0"
+    sprite: {fileID: 21300000, guid: 397482eb91ac4a7785ee16acaec073d1, type: 3}
+    backSprite: {fileID: 21300000, guid: a784007f436c4b82b46025e020564b1e, type: 3}
+    grade: 0
+    type: 15
+  - id: slowking
+    displayName: "\uC57C\uB3C4\uD0B9"
+    sprite: {fileID: 21300000, guid: c3bd347743f548ff998c6604cb9f43d4, type: 3}
+    backSprite: {fileID: 21300000, guid: 1fbf9ea7a27e4fd38119ecc68a8cae2d, type: 3}
+    grade: 1
+    type: 2
+  - id: misdreavus
+    displayName: "\uBB34\uC6B0\uB9C8"
+    sprite: {fileID: 21300000, guid: 86019756b377486fb39d8a23b258bf9f, type: 3}
+    backSprite: {fileID: 21300000, guid: bf24e79580664d519311344cf98e091b, type: 3}
+    grade: 1
+    type: 13
+  - id: unown
+    displayName: "\uC548\uB18D"
+    sprite: {fileID: 21300000, guid: 184fef224a714ca6af2de414e25feec7, type: 3}
+    backSprite: {fileID: 21300000, guid: 569755d64c234aff9d27549cd0dafa4d, type: 3}
+    grade: 0
+    type: 10
+  - id: wobbuffet
+    displayName: "\uB9C8\uC790\uC6A9"
+    sprite: {fileID: 21300000, guid: 24185c88ebad40c39f0dcedaf7d14cae, type: 3}
+    backSprite: {fileID: 21300000, guid: 3328b307a7a44136a0fa8cd71d8bad85, type: 3}
+    grade: 1
+    type: 10
+  - id: girafarig
+    displayName: "\uD0A4\uB9C1\uD0A4"
+    sprite: {fileID: 21300000, guid: 02bc5f0af9114915a73ba5ec213b6647, type: 3}
+    backSprite: {fileID: 21300000, guid: 04ab5a9da7b44d43a277dd1aca71a35a, type: 3}
+    grade: 0
+    type: 0
+  - id: pineco
+    displayName: "\uD53C\uCF58"
+    sprite: {fileID: 21300000, guid: dfc02ae9d7174bd28c95b934cd45ee85, type: 3}
+    backSprite: {fileID: 21300000, guid: 90b0b003bad84545aeb562beadbb14f8, type: 3}
+    grade: 0
+    type: 11
+  - id: forretress
+    displayName: "\uC3D8\uCF58"
+    sprite: {fileID: 21300000, guid: 442c4c3f5afd46f4814a6ced340191eb, type: 3}
+    backSprite: {fileID: 21300000, guid: e86e356dc17547eb900b09e56718332e, type: 3}
+    grade: 0
+    type: 11
+  - id: dunsparce
+    displayName: "\uB178\uACE0\uCE58"
+    sprite: {fileID: 21300000, guid: 6402a524277045ed9956b0a6d0b4cde0, type: 3}
+    backSprite: {fileID: 21300000, guid: 6770a2cf2509493baffb640ba831fbfe, type: 3}
+    grade: 0
+    type: 0
+  - id: gligar
+    displayName: "\uAE00\uB77C\uC774\uAC70"
+    sprite: {fileID: 21300000, guid: b14c979f26f048cfbc8c23a9bbe6fa81, type: 3}
+    backSprite: {fileID: 21300000, guid: a06b18da1bcc4a9aab090354bc0a4471, type: 3}
+    grade: 0
+    type: 8
+  - id: steelix
+    displayName: "\uAC15\uCCA0\uD1A4"
+    sprite: {fileID: 21300000, guid: 7db20c19907d49f8b9869ba33ef7662d, type: 3}
+    backSprite: {fileID: 21300000, guid: 362310af16be4209be1705008f158716, type: 3}
+    grade: 2
+    type: 16
+  - id: snubbull
+    displayName: "\uBE14\uB8E8"
+    sprite: {fileID: 21300000, guid: 870248f4df104a6db84da8961940eaca, type: 3}
+    backSprite: {fileID: 21300000, guid: 206b7545209b4bf9a170d24db383a0dc, type: 3}
+    grade: 0
+    type: 17
+  - id: granbull
+    displayName: "\uADF8\uB791\uBE14\uB8E8"
+    sprite: {fileID: 21300000, guid: 499ce517d2fc40938d69be65ca6be166, type: 3}
+    backSprite: {fileID: 21300000, guid: 582715652c2543f1b30c0f12c0ee67cc, type: 3}
+    grade: 0
+    type: 17
+  - id: qwilfish
+    displayName: "\uCE68\uBC14\uB8E8"
+    sprite: {fileID: 21300000, guid: 35b40e1f0fa3456eb7b18e46e61a1d2f, type: 3}
+    backSprite: {fileID: 21300000, guid: 8b161406ff7a4e07bf858a26335c7625, type: 3}
+    grade: 0
+    type: 2
+  - id: scizor
+    displayName: "\uD56B\uC0BC"
+    sprite: {fileID: 21300000, guid: 8bca6911b7784895982745dc733af335, type: 3}
+    backSprite: {fileID: 21300000, guid: c4b10ae6b3ab4627b81dfe0f091ddd2c, type: 3}
+    grade: 2
+    type: 11
+  - id: shuckle
+    displayName: "\uB2E8\uB2E8\uC9C0"
+    sprite: {fileID: 21300000, guid: f906c5f4b68e4ea4b9193cd79b5bbf6b, type: 3}
+    backSprite: {fileID: 21300000, guid: 84662ed18495404fa95146fc6332c3a7, type: 3}
+    grade: 0
+    type: 11
+  - id: heracross
+    displayName: "\uD5E4\uB77C\uD06C\uB85C\uC2A4"
+    sprite: {fileID: 21300000, guid: f815cf2afba7493e82d5a2ebb6594170, type: 3}
+    backSprite: {fileID: 21300000, guid: 16d22b4d2f074c36beb0c0122b91a5a8, type: 3}
+    grade: 2
+    type: 11
+  - id: sneasel
+    displayName: "\uD3EC\uD478\uB2C8"
+    sprite: {fileID: 21300000, guid: 08768c3fc6234e8b950e5c975d3c6c61, type: 3}
+    backSprite: {fileID: 21300000, guid: 0f022fc904d94519a7f03e9dbdb54085, type: 3}
+    grade: 1
+    type: 15
+  - id: teddiursa
+    displayName: "\uAE5C\uC9C0\uACF0"
+    sprite: {fileID: 21300000, guid: 5fb9257c259646c3af2fdfc1ddcb0f4a, type: 3}
+    backSprite: {fileID: 21300000, guid: 2cdf8a6e2e764de5ba74957e308ba8bf, type: 3}
+    grade: 0
+    type: 0
+  - id: ursaring
+    displayName: "\uB9C1\uACF0"
+    sprite: {fileID: 21300000, guid: cc429ad1a76c48bba8994b9f8a429e41, type: 3}
+    backSprite: {fileID: 21300000, guid: 7da5bfd3df7642a19da25e1895be9b90, type: 3}
+    grade: 2
+    type: 0
+  - id: slugma
+    displayName: "\uB9C8\uADF8\uB9C8\uADF8"
+    sprite: {fileID: 21300000, guid: 8963416e606a4ecb8bead3efdd54997f, type: 3}
+    backSprite: {fileID: 21300000, guid: a0d5f3a264514ec38637cd94baf9d66e, type: 3}
+    grade: 0
+    type: 1
+  - id: magcargo
+    displayName: "\uB9C8\uADF8\uCE74\uB974\uACE0"
+    sprite: {fileID: 21300000, guid: 6df7ed518510472ba3e628d61fe0de90, type: 3}
+    backSprite: {fileID: 21300000, guid: c898cae9d0fe4e7a8c533ed8f983baec, type: 3}
+    grade: 1
+    type: 1
+  - id: swinub
+    displayName: "\uAFB8\uAFB8\uB9AC"
+    sprite: {fileID: 21300000, guid: 7d2c2e809a964ccb9615816293bd462f, type: 3}
+    backSprite: {fileID: 21300000, guid: 3e9238240b5648d58a8bf1f73f3bd26a, type: 3}
+    grade: 0
+    type: 5
+  - id: piloswine
+    displayName: "\uBA54\uAFB8\uB9AC"
+    sprite: {fileID: 21300000, guid: e005d830cd214e37a4edd23ee38c780f, type: 3}
+    backSprite: {fileID: 21300000, guid: ab5fc8a9ba6e47eba652a156c59a4258, type: 3}
+    grade: 1
+    type: 5
+  - id: corsola
+    displayName: "\uCF54\uC0B0\uD638"
+    sprite: {fileID: 21300000, guid: 528a375000d5410a93681e513c0da582, type: 3}
+    backSprite: {fileID: 21300000, guid: ac22dad598b54f9492cb081e1dc5915b, type: 3}
+    grade: 1
+    type: 2
+  - id: remoraid
+    displayName: "\uCD1D\uC5B4"
+    sprite: {fileID: 21300000, guid: 19aa169296d5408c9972a60801913f3e, type: 3}
+    backSprite: {fileID: 21300000, guid: b9f050d002b54a4494fbba9db434edbe, type: 3}
+    grade: 0
+    type: 2
+  - id: octillery
+    displayName: "\uB300\uD3EC\uBB34\uB178"
+    sprite: {fileID: 21300000, guid: 7888c9b6fa2f4b6e89cb47b0433c9312, type: 3}
+    backSprite: {fileID: 21300000, guid: 1c1b4bce5ba5400d871c271beb609c8f, type: 3}
+    grade: 1
+    type: 2
+  - id: delibird
+    displayName: "\uB51C\uB9AC\uBC84\uB4DC"
+    sprite: {fileID: 21300000, guid: 900c09ff5dd541aaaf2b9d0f2c5e8b2e, type: 3}
+    backSprite: {fileID: 21300000, guid: 34601d3502684604bd700d2d88aa72d1, type: 3}
+    grade: 0
+    type: 5
+  - id: mantine
+    displayName: "\uB9CC\uD0C0\uC778"
+    sprite: {fileID: 21300000, guid: 5a75d2a132fe4b3e892dac7476262184, type: 3}
+    backSprite: {fileID: 21300000, guid: 5acfdfb7c1314c28b7a2abb28938f98a, type: 3}
+    grade: 1
+    type: 2
+  - id: skarmory
+    displayName: "\uBB34\uC7A5\uC870"
+    sprite: {fileID: 21300000, guid: 36c9eac4d27e4cd0889b7a7b2d8b7d1d, type: 3}
+    backSprite: {fileID: 21300000, guid: 0a9c2d79031e446b8e77f8ea89abb611, type: 3}
+    grade: 1
+    type: 16
+  - id: houndour
+    displayName: "\uB378\uBE4C"
+    sprite: {fileID: 21300000, guid: 52a46a7989eb49e5b39d081f00156d23, type: 3}
+    backSprite: {fileID: 21300000, guid: d004d3ffdd74412691d94b1ef456523f, type: 3}
+    grade: 0
+    type: 15
+  - id: houndoom
+    displayName: "\uD5EC\uAC00"
+    sprite: {fileID: 21300000, guid: b24b481430184b3396d6b9c25c4f8718, type: 3}
+    backSprite: {fileID: 21300000, guid: 4017df007ece44e1bb282103a3168db4, type: 3}
+    grade: 2
+    type: 15
+  - id: kingdra
+    displayName: "\uD0B9\uB4DC\uB77C"
+    sprite: {fileID: 21300000, guid: fdfa6fb6b609497087ca8a291d2c5e50, type: 3}
+    backSprite: {fileID: 21300000, guid: 97dbae6857a54e81ae3b78df6041685c, type: 3}
+    grade: 1
+    type: 2
+  - id: phanpy
+    displayName: "\uCF54\uCF54\uB9AC"
+    sprite: {fileID: 21300000, guid: e93ae56b920b479f84314f0811bb5a46, type: 3}
+    backSprite: {fileID: 21300000, guid: e86dc42f4891430f804c036dcc20bf90, type: 3}
+    grade: 0
+    type: 8
+  - id: donphan
+    displayName: "\uCF54\uB9AC\uAC11"
+    sprite: {fileID: 21300000, guid: 3617e321660e4d22a2fe4b85b4dac292, type: 3}
+    backSprite: {fileID: 21300000, guid: be14729738044ec0a602b822fea1b952, type: 3}
+    grade: 1
+    type: 8
+  - id: porygon2
+    displayName: "\uD3F4\uB9AC\uACE42"
+    sprite: {fileID: 21300000, guid: 178d4f22a4934754971fbf450c86cba0, type: 3}
+    backSprite: {fileID: 21300000, guid: 90112ef389934ac8b714c09a20556a9f, type: 3}
+    grade: 2
+    type: 0
+  - id: stantler
+    displayName: "\uB178\uB77C\uD0A4"
+    sprite: {fileID: 21300000, guid: 699b27e4e94c4af9ac320edbf1188df0, type: 3}
+    backSprite: {fileID: 21300000, guid: ec78913d8eb341b09bccd0d22680fbf1, type: 3}
+    grade: 1
+    type: 0
+  - id: smeargle
+    displayName: "\uB8E8\uBE0C\uB3C4"
+    sprite: {fileID: 21300000, guid: c6dbf0c49c054d3ba9ae04ed044c7208, type: 3}
+    backSprite: {fileID: 21300000, guid: 7bbf234cc6b24bd3bed7af1ea8d0cff9, type: 3}
+    grade: 0
+    type: 0
+  - id: tyrogue
+    displayName: "\uBC30\uB8E8\uD0A4"
+    sprite: {fileID: 21300000, guid: a3f491ed3ea44493a0eb92f137ce26a0, type: 3}
+    backSprite: {fileID: 21300000, guid: b71f8d33a33949059b53817f92163056, type: 3}
+    grade: 0
+    type: 6
+  - id: hitmontop
+    displayName: "\uCE74\uD3EC\uC5D0\uB77C"
+    sprite: {fileID: 21300000, guid: 2fef7850d2d9441fbb4fcb4754a9da10, type: 3}
+    backSprite: {fileID: 21300000, guid: 2f08b07da9cd45fa90ae20000a9f0e76, type: 3}
+    grade: 1
+    type: 6
+  - id: smoochum
+    displayName: "\uBF40\uBF40\uB77C"
+    sprite: {fileID: 21300000, guid: 83bbf196c9934699af5863294fc021ca, type: 3}
+    backSprite: {fileID: 21300000, guid: 3a018a99f9ba4ecbbdaddbfd55677793, type: 3}
+    grade: 0
+    type: 5
+  - id: elekid
+    displayName: "\uC5D0\uB808\uD0A4\uB4DC"
+    sprite: {fileID: 21300000, guid: 4614630060fb412297cc98bf5ef863c5, type: 3}
+    backSprite: {fileID: 21300000, guid: 572e3aa5fc50478c9d47b5ed91ba3aa6, type: 3}
+    grade: 0
+    type: 3
+  - id: magby
+    displayName: "\uB9C8\uADF8\uBE44"
+    sprite: {fileID: 21300000, guid: 68cf8331c3bf439c846b1d6d0a581e4f, type: 3}
+    backSprite: {fileID: 21300000, guid: 6b57fd3874674d39ad29e4b4f1457a91, type: 3}
+    grade: 0
+    type: 1
+  - id: miltank
+    displayName: "\uBC00\uD0F1\uD06C"
+    sprite: {fileID: 21300000, guid: 7469d6d426cd4f768ce5f5f20a50f131, type: 3}
+    backSprite: {fileID: 21300000, guid: 02e6b8a2b9134d4282fd79c35d147db4, type: 3}
+    grade: 1
+    type: 0
+  - id: blissey
+    displayName: "\uD574\uD53C\uB108\uC2A4"
+    sprite: {fileID: 21300000, guid: f0e17c7c9cdb42e080b1840d9409ac05, type: 3}
+    backSprite: {fileID: 21300000, guid: 028176b69a054afa89e95a4c53e4b059, type: 3}
+    grade: 1
+    type: 0
+  - id: raikou
+    displayName: "\uB77C\uC774\uCF54"
+    sprite: {fileID: 21300000, guid: 23bae7c8cfb74a6383a05179c539f5f3, type: 3}
+    backSprite: {fileID: 21300000, guid: a4be78a83cb5424c883c7b8914818424, type: 3}
+    grade: 3
+    type: 3
+  - id: entei
+    displayName: "\uC564\uD14C\uC774"
+    sprite: {fileID: 21300000, guid: 981bc873d217429bb08f8036c6a57e42, type: 3}
+    backSprite: {fileID: 21300000, guid: 85acf05c85724066a82b19e59c72bf52, type: 3}
+    grade: 3
+    type: 1
+  - id: suicune
+    displayName: "\uC2A4\uC774\uCFE4"
+    sprite: {fileID: 21300000, guid: 9edaf328e3f748cf8d200cb1e13e2b5b, type: 3}
+    backSprite: {fileID: 21300000, guid: e3e0690e88d541f680efa67f11c8e6a3, type: 3}
+    grade: 3
+    type: 2
+  - id: larvitar
+    displayName: "\uC560\uBC84\uB77C\uC2A4"
+    sprite: {fileID: 21300000, guid: 5f7c5766474f49e5bcb90641078ab75e, type: 3}
+    backSprite: {fileID: 21300000, guid: 3ea21d9845aa4b5cb39311661a51b828, type: 3}
+    grade: 0
+    type: 12
+  - id: pupitar
+    displayName: "\uB370\uAE30\uB77C\uC2A4"
+    sprite: {fileID: 21300000, guid: bfa558063c6144589db8a5f7d1162e10, type: 3}
+    backSprite: {fileID: 21300000, guid: f247cb26e633476ca01cffaa1489ac62, type: 3}
+    grade: 1
+    type: 12
+  - id: tyranitar
+    displayName: "\uB9C8\uAE30\uB77C\uC2A4"
+    sprite: {fileID: 21300000, guid: f4843765136f4d588f8b5db6f8a071e4, type: 3}
+    backSprite: {fileID: 21300000, guid: 909008c6cb4e48cfb2c6a59a3708ba8f, type: 3}
+    grade: 2
+    type: 12
+  - id: lugia
+    displayName: "\uB8E8\uAE30\uC544"
+    sprite: {fileID: 21300000, guid: 0f804d75a2b847a6b8f53a930bce915f, type: 3}
+    backSprite: {fileID: 21300000, guid: 258830aad9a844bcae53c1c32b09707b, type: 3}
+    grade: 3
+    type: 10
+  - id: ho-oh
+    displayName: "\uCE60\uC0C9\uC870"
+    sprite: {fileID: 21300000, guid: cc71b340e2fd4a858206ba0b6983278b, type: 3}
+    backSprite: {fileID: 21300000, guid: 10858a50a07d496fa2ed6b97f5a98598, type: 3}
+    grade: 3
+    type: 1
+  - id: celebi
+    displayName: "\uC138\uB808\uBE44"
+    sprite: {fileID: 21300000, guid: 9995891ca2274a648949ca2e9dc3ceae, type: 3}
+    backSprite: {fileID: 21300000, guid: e28096e13148462db6b881d3ee90da8c, type: 3}
+    grade: 4
+    type: 10
